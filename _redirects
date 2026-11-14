@@ -19,3 +19,9 @@
 /s10k/*                                    /ukulele-fundamental/rvd-ukulele-fundamental-set26-op  302
 /clube-do-ukulele/ev-semana-grupo-vip/*    /ukulele-fundamental/rvd-ukulele-fundamental-set26-op  302
 /ukulele-fundamental/ev-semana-grupo-vip/* /ukulele-fundamental/rvd-ukulele-fundamental-set26-op  302
+
+# Destrava Ukulele: evento de 28 a 30/07/2026, encerrado. A captação no ManyChat
+# foi desligada em 13/11/2026. Desde 14/11/2026 a pasta inteira (inscrição,
+# inscrito, reprises e oferta) leva para a VSL fechada do Clube, a pedido do
+# Mateus. Os arquivos continuam no repo; para reabrir, apagar a linha.
+/destrava-ukulele/*                        /clube-do-ukulele/rvd-clube-do-ukulele-rvd4v1-vert-cl  302
